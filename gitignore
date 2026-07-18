@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+database/finsight.db
+database/finsight_backup_*.db
+.env
+*.egg-info/
+.DS_Store
